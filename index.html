@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>აფხაზეთი — გეოგრაფიის პროექტი</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- უკანა ფონის ფოტო-ფენა და ბუნებრივი გამჭვირვალე ფილტრი -->
+    <div class="bg-photo-layer" id="bgPhotoLayer"></div>
+    <div class="bg-overlay"></div>
+
+    <!-- ზედა ნავიგაცია -->
+    <header class="glass-nav hidden" id="mainHeader">
+        <div class="brand" onclick="goToPage(0)">
+            <i class="fa-solid fa-compass"></i>
+            <span>აფხაზეთი</span>
+        </div>
+        <nav class="nav-menu" id="navMenu">
+            <button class="nav-pill" data-page="0"><i class="fa-solid fa-house"></i> მთავარი</button>
+            <button class="nav-pill" data-page="1">1. შესავალი</button>
+            <button class="nav-pill" data-page="2">2. მდებარეობა</button>
+            <button class="nav-pill" data-page="3">3. მოსახლეობა</button>
+            <button class="nav-pill" data-page="4">4. კლიმატი და რელიეფი</button>
+            <button class="nav-pill" data-page="5">5. მდინარეები</button>
+            <button class="nav-pill" data-page="6">6. ღირსშესანიშნაობები</button>
+            <button class="nav-pill" data-page="7">7. დასკვნა</button>
+        </nav>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="მენიუ">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <!-- მთავარი კონტეინერი -->
+    <main class="workspace">
+
+        <!-- ფეიჯი 0: სუფთა ვიზუალური მთავარი ფეიჯი -->
+        <section class="page active" id="page-0">
+            <div class="hero-stage">
+                <div class="hero-glass-panel">
+                    <div class="hero-tags">
+                        <span><i class="fa-solid fa-water"></i> შავი ზღვა</span>
+                        <span><i class="fa-solid fa-mountain-sun"></i> კავკასიონი</span>
+                        <span><i class="fa-solid fa-seedling"></i> სუბტროპიკები</span>
+                    </div>
+                    <p class="hero-kicker">საქართველოს გეოგრაფია</p>
+                    <h1 class="hero-title">აფხაზეთი</h1>
+                    <p class="hero-sub">სანაპირო ზოლის, მაღალი მთებისა და მდიდარი ბუნების მხარე</p>
+
+                    <div class="hero-cta">
+                        <button class="btn-primary" onclick="goToPage(1)">
+                            <span>გვერდებზე გადასვლა</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="hero-cards-strip">
+                        <div class="mini-tile" onclick="goToPage(1)"><strong>01</strong><span>შესავალი</span></div>
+                        <div class="mini-tile" onclick="goToPage(2)"><strong>02</strong><span>მდებარეობა</span></div>
+                        <div class="mini-tile" onclick="goToPage(3)"><strong>03</strong><span>მოსახლეობა</span></div>
+                        <div class="mini-tile" onclick="goToPage(4)"><strong>04</strong><span>კლიმატი და რელიეფი</span></div>
+                        <div class="mini-tile" onclick="goToPage(5)"><strong>05</strong><span>მდინარეები</span></div>
+                        <div class="mini-tile" onclick="goToPage(6)"><strong>06</strong><span>ღირსშესანიშნაობები</span></div>
+                        <div class="mini-tile" onclick="goToPage(7)"><strong>07</strong><span>დასკვნა</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ფეიჯი 1: შესავალი -->
+        <section class="page" id="page-1">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">01 / 07</span>
+                    <h2>შესავალი</h2>
+                </div>
+
+                <div class="media-banner hero-banner-size">
+                    <img src="https://jam-news.net/app/uploads/2025/07/original.jpg" alt="შავი ზღვის სანაპირო ზოლი">
+                    <div class="media-caption">შავი ზღვის სანაპირო ზოლი და აფხაზეთის ლანდშაფტი</div>
+                </div>
+
+                <div class="extended-text">
+                    <p>აფხაზეთი საქართველოს ერთ-ერთი უმნიშვნელოვანესი და უმშვენიერესი ისტორიულ-გეოგრაფიული მხარეა, რომელიც გამოირჩევა განსაკუთრებული ბუნებრივი მრავალფეროვნებით, მდიდარი კულტურული მემკვიდრეობითა და სტრატეგიული მდებარეობით შავი ზღვის სანაპიროზე. აქ ერთმანეთთან არის შერწყმული მაღალი კავკასიონის ქედის მთები, ღრმა კარსტული მღვიმეები, ალპური ტბები, სწრაფი მდინარეები და თბილი სუბტროპიკული სანაპირო ზოლი, რაც ამ კუთხეს საქართველოს ბუნების ნამდვილ საგანძურად აქცევს.</p>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(0)"><i class="fa-solid fa-house"></i> მთავარი ფეიჯი</button>
+                    <button class="btn-primary" onclick="goToPage(2)">შემდეგი: მდებარეობა <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 2: მდებარეობა -->
+        <section class="page" id="page-2">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">02 / 07</span>
+                    <h2>გეოგრაფიული მდებარეობა</h2>
+                </div>
+
+                <div class="two-col-showcase">
+                    <div class="media-card side-card-size">
+                        <img src="https://jam-news.net/app/uploads/2025/07/original.jpg" alt="აფხაზეთის სანაპირო ზოლი">
+                        <div class="media-caption">სანაპირო ზოლი — 200 კმ-ზე მეტი</div>
+                    </div>
+                    <div class="extended-text">
+                        <p>აფხაზეთი მდებარეობს საქართველოს უკიდურეს ჩრდილო-დასავლეთ ნაწილში, შავი ზღვის ჩრდილო-აღმოსავლეთ სანაპიროზე, და უჭირავს დაახლოებით 8,7 ათასი კვადრატული კილომეტრი ფართობი. ჩრდილოეთიდან და ჩრდილო-აღმოსავლეთიდან მას ესაზღვრება კავკასიონის მთავარი წყალგამყოფი ქედი, სამხრეთ-აღმოსავლეთიდან საქართველოს სხვა ისტორიული კუთხე სამეგრელო, ხოლო დასავლეთით და სამხრეთ-დასავლეთით შავი ზღვა და მდინარე ფსოუ. მისი სანაპირო ზოლი 200 კილომეტრზე მეტზეა გადაჭიმული და ისტორიულად მნიშვნელოვან საზღვაო და სახმელეთო გზაჯვარედინს წარმოადგენდა.</p>
+                    </div>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(1)"><i class="fa-solid fa-arrow-left"></i> წინა: შესავალი</button>
+                    <button class="btn-primary" onclick="goToPage(3)">შემდეგი: მოსახლეობა <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 3: მოსახლეობა -->
+        <section class="page" id="page-3">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">03 / 07</span>
+                    <h2>მოსახლეობა</h2>
+                </div>
+
+                <div class="media-banner pop-banner-size">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsf3b2m57xogblEKsSBJt80XRvkhtR9RHzyG5E2085EKN9y8_ZKkDMewUR&s=10" alt="სოხუმის ხედი და მოსახლეობა">
+                    <div class="media-caption">სოხუმი და სანაპირო ზოლის დასახლებები</div>
+                </div>
+
+                <div class="extended-text">
+                    <p>აფხაზეთის მოსახლეობა ისტორიულად გამოირჩეოდა მრავალფეროვანი ეთნიკური და დემოგრაფიული სურათით, რომელშიც მნიშვნელოვანი ადგილი ეკავათ ქართველებსა და აფხაზებს, ასევე სხვა ეროვნებების წარმომადგენლებს. მოსახლეობის უდიდესი ნაწილი ტრადიციულად სახლობდა სანაპირო ზოლსა და მდინარეების ხეობებში, სადაც განლაგებულია ისეთი ისტორიული ქალაქები და დასახლებები, როგორიცაა სოხუმი, გაგრა, ბიჭვინთა, ახალი ათონი, გუდაუთა, ოჩამჩირე და გალი. კონფლიქტებისა და იძულებითი გადაადგილების შედეგად რეგიონის დემოგრაფიული სურათი მნიშვნელოვნად შეიცვალა და მრავალი ადამიანი საკუთარ მშობლიურ კერას მოწყდა.</p>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(2)"><i class="fa-solid fa-arrow-left"></i> წინა: მდებარეობა</button>
+                    <button class="btn-primary" onclick="goToPage(4)">შემდეგი: კლიმატი და რელიეფი <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 4: კლიმატი და რელიეფი -->
+        <section class="page" id="page-4">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">04 / 07</span>
+                    <h2>კლიმატი და რელიეფი</h2>
+                </div>
+
+                <div class="media-banner relief-banner-size">
+                    <img src="https://cdn.georgiantravelguide.com/storage/files/afkhazeti-abkhazia-1.jpg" alt="კავკასიონის მთები და რელიეფი">
+                    <div class="media-caption">კავკასიონის მთები და ვერტიკალური ბუნებრივი სარტყელები</div>
+                </div>
+
+                <div class="extended-text">
+                    <p>აფხაზეთის რელიეფი უმთავრესად მთიანია და მასზე მკვეთრად გამოხატულია სიმაღლებრივი სარტყელობრიობა, რაც სანაპირო დაბლობიდან მაღალმთიან კავკასიონამდე თანდათან იცვლება. რეგიონში გავრცელებულია კირქვული მასივები და მსოფლიოში ცნობილი ღრმა კარსტული მღვიმეები, მათ შორის კრუბერა და ახალი ათონის მღვიმე. ჰავა ძირითადად ნოტიო სუბტროპიკულია ზღვისპირა ზოლში, ხოლო მთებში უფრო გრილი და ნალექიანი კლიმატია, რასაც კავკასიონის ქედი ჩრდილოეთის ცივი ჰაერის მასებისგან იცავს და ხელს უწყობს მდიდარი მცენარეული საფარის ჩამოყალიბებას.</p>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(3)"><i class="fa-solid fa-arrow-left"></i> წინა: მოსახლეობა</button>
+                    <button class="btn-primary" onclick="goToPage(5)">შემდეგი: მდინარეები <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 5: მდინარეები -->
+        <section class="page" id="page-5">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">05 / 07</span>
+                    <h2>მდინარეები</h2>
+                </div>
+
+                <div class="media-banner river-banner-size">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw7R4WYz3o__CDvqeDvDAGt9gpIkS7qNklMXHK8u0BjjGcPk7Grm7taGUw&s=10" alt="აფხაზეთის მდინარეები">
+                    <div class="media-caption">მთის მდინარეები, კარსტული კვება და სწრაფი ხეობები</div>
+                </div>
+
+                <div class="extended-text">
+                    <p>აფხაზეთის ტერიტორიაზე მრავალი წყალუხვი და სწრაფი მდინარე მიედინება, რომლებიც ძირითადად კავკასიონის მთებში იღებენ სათავეს და პირდაპირ შავ ზღვას ერთვიან. ყველაზე დიდ და მნიშვნელოვან მდინარეებს შორის არის ბზიფი, კოდორი, გუმისთა, ღალიძგა, ფსოუ და ენგური, რომლებიც გამოირჩევიან ღრმა ხეობებით, კალაპოტის დიდი დაქანებითა და ჰიდროენერგეტიკული პოტენციალით. მთის მდინარეების წყლები ინტენსიურად იკვებება თოვლის, წვიმისა და მიწისქვეშა კარსტული წყლებით, რის გამოც წლის განმავლობაში მაღალი წყალუხვობით ხასიათდება.</p>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(4)"><i class="fa-solid fa-arrow-left"></i> წინა: კლიმატი და რელიეფი</button>
+                    <button class="btn-primary" onclick="goToPage(6)">შემდეგი: ღირსშესანიშნაობები <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 6: ღირსშესანიშნაობები -->
+        <section class="page" id="page-6">
+            <article class="glass-panel">
+                <div class="panel-head">
+                    <span class="step-badge">06 / 07</span>
+                    <h2>ღირსშესანიშნაობები</h2>
+                </div>
+
+                <div class="sights-scroll-box">
+                    <div class="extended-text">
+                        <p>აფხაზეთი მდიდარია როგორც ბუნებრივი, ისე ისტორიულ-არქიტექტურული ღირსშესანიშნაობებით, რომლებიც მთელი საქართველოს მასშტაბით განსაკუთრებულ ინტერესს იწვევს. გამორჩეული ადგილებია მაღალმთიანი რიწის ტბა, ახალი ათონის მღვიმე და მონასტერი, ბიჭვინთის ტაძარი, ანაკოფიის ციხე, ბესლეთის ხიდი, კრუბერას მღვიმე და გაგრის ისტორიული კომპლექსი. ეს ძეგლები და ბუნებრივი ძეგლები ერთდროულად ასახავენ მხარის უძველეს ისტორიას, ხუროთმოძღვრულ ტრადიციებსა და ბუნების გამორჩეულ სილამაზეს.</p>
+                    </div>
+
+                    <div class="sight-cards-stack">
+                        <div class="sight-row">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b7/Greater_Ritsa_Lake.jpg?utm_source=ka.wikipedia.org&utm_campaign=index&utm_content=original" alt="რიწის ტბა">
+                            <div>
+                                <h3>რიწის ტბა</h3>
+                                <p>ზღვის დონიდან დაახლოებით 884 მეტრზე მდებარე მაღალმთიანი ტბა, რომელიც კავკასიონის ტყიან ფერდობებს შორისაა მოქცეული და ფირუზისფერი წყლითა და მთის კონტრასტული ხედებით გამოირჩევა.</p>
+                            </div>
+                        </div>
+
+                        <div class="sight-row">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Novoafonsky_monastyr.jpg?utm_source=ka.wikipedia.org&utm_campaign=index&utm_content=original" alt="ახალი ათონის მონასტერი">
+                            <div>
+                                <h3>ახალი ათონის მონასტერი და მღვიმე</h3>
+                                <p>მე-19 საუკუნის სამონასტრო კომპლექსი და მასშტაბური კარსტული მღვიმე, რომლებიც აერთიანებს ისტორიულ არქიტექტურასა და მიწისქვეშა კირქვულ დარბაზებს.</p>
+                            </div>
+                        </div>
+
+                        <div class="sight-row">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMP-UfARHneWT8rHWPE2aBVhF89QEiLnuMZ5UAYKB4Ow&s=10" alt="გაგრის კოლონადა">
+                            <div>
+                                <h3>გაგრის კოლონადა და სანაპირო პარკი</h3>
+                                <p>სანაპირო ზოლის ერთ-ერთი ყველაზე ცნობილი საკურორტო სიმბოლო, რომელიც მდებარეობს შავი ზღვისპირა პარკსა და სუბტროპიკულ მწვანე ზოლში.</p>
+                            </div>
+                        </div>
+
+                        <div class="sight-row">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn_kYmaCNIQrsLC_jmqCpVBqENM8vT76cLxJm7W3O8JQ&s=10" alt="ბიჭვინთის ტაძარი">
+                            <div>
+                                <h3>ბიჭვინთის ტაძარი და სანაპირო</h3>
+                                <p>ისტორიული ქრისტიანული ძეგლი სანაპირო ზოლზე, რომელიც ახლოს მდებარეობს სუბტროპიკულ ფიჭვნართან და შავი ზღვის ყურესთან.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(5)"><i class="fa-solid fa-arrow-left"></i> წინა: მდინარეები</button>
+                    <button class="btn-primary" onclick="goToPage(7)">შემდეგი: დასკვნა <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </article>
+        </section>
+
+        <!-- ფეიჯი 7: დასკვნა -->
+        <section class="page" id="page-7">
+            <article class="glass-panel tall-panel">
+                <div class="panel-head">
+                    <span class="step-badge">07 / 07</span>
+                    <h2>დასკვნა</h2>
+                </div>
+
+                <div class="media-banner final-banner-size">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Novoafonsky_monastyr.jpg?utm_source=ka.wikipedia.org&utm_campaign=index&utm_content=original" alt="კულტურული და ბუნებრივი მემკვიდრეობა">
+                    <div class="media-caption">ბუნებრივი და კულტურული მემკვიდრეობის ერთობა</div>
+                </div>
+
+                <div class="extended-text">
+                    <p>აფხაზეთის გეოგრაფიული თავისებურებების შესწავლა თვალნათლივ აჩვენებს, თუ რამდენად მრავალფეროვანი და ღირებული ბუნებრივი და კულტურული სივრცეა ეს კუთხე საქართველოსთვის. მისი ზღვისპირა კლიმატი, მთის რელიეფი, წყალუხვი მდინარეები და უნიკალური ღირსშესანიშნაობები ქმნიან განუმეორებელ გარემოს, რომლის შენარჩუნება, შესწავლა და მომავალი თაობებისთვის გადაცემა თითოეული ჩვენგანისთვის მნიშვნელოვანი ცოდნა და პასუხისმგებლობაა.</p>
+                </div>
+
+                <div class="panel-footer">
+                    <button class="btn-ghost" onclick="goToPage(6)"><i class="fa-solid fa-arrow-left"></i> წინა: ღირსშესანიშნაობები</button>
+                    <button class="btn-primary" onclick="goToPage(0)"><i class="fa-solid fa-house"></i> მთავარ ფეიჯზე დაბრუნება</button>
+                </div>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- ქვედა პროგრეს ზოლი -->
+    <div class="bottom-progress">
+        <div class="bottom-progress-fill" id="progressFill"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
